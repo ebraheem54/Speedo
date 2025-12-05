@@ -1,0 +1,35 @@
+[33mcommit 9a719944a8ed4a26f63de312ef1ae3d8d6d8b6f4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Sal Obied <salahuobed14@gmail.com>
+Date:   Mon Dec 2 18:43:21 2024 +0300
+
+    Removed Cart
+    Introduced Payment, Category, OrderStoreProduct, StoreProduct
+    Added Factories / Database Seeder
+    Changed The Relation between Store and Product to become many-To-many
+
+[33mcommit 2e4b22f10e9b6405b005fcf7f4a2466945f20a14[m
+Author: Salah Obied <salahuobed14@gmail.com>
+Date:   Sat Nov 30 01:35:54 2024 +0300
+
+    initial commit
+
+[33mcommit b63519aba378a346c3afde0987e3b292a70ead07[m
+Author: Salah Obied <salahuobed14@gmail.com>
+Date:   Sat Nov 30 01:02:37 2024 +0300
+
+    intitial commit
+    
+    # Conflicts:
+    #       README.md
+
+[33mcommit ba79dc4948965ec7e914ff2d6db6d1ca5c14d5cc[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: Sal Obied <salahuobed14@gmail.com>
+Date:   Fri Nov 29 22:09:55 2024 +0000
+
+    Delete README.md
+
+[33mcommit 4772b8f548352fe641b12a1b0d5bf20084c4987a[m
+Author: Sal Obied <salahuobed14@gmail.com>
+Date:   Fri Nov 29 21:30:17 2024 +0000
+
+    Initial commit
